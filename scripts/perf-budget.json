@@ -1,0 +1,10 @@
+{
+  "paths": [
+    "index.html",
+    "styles.css",
+    "src",
+    "observabilidade-ui.js"
+  ],
+  "maxBytes": 81135,
+  "nota": "medido 22/12/2026 no nascimento: 78014 bytes (16 registros com orgao, periodo, campos, aviso, fonte e data, dossie forense e grafico em canvas); budget = medido +4% (ratchet)"
+}

@@ -1,0 +1,42 @@
+{
+  "description": "Painel comparável dos incidentes com dados ligados a chaves Pix: 16 registros de 12 incidentes por órgão, período de acesso, campos expostos, pessoas atingidas e dias até o aviso público, sem somar chaves com pessoas, com fonte e data em cada número. Site estático, zero dependência de runtime.",
+  "devDependencies": {
+    "@stryker-mutator/core": "^10.1.1",
+    "axe-core": "4.10.3",
+    "knip": "6.57.0",
+    "pixelmatch": "^8.0.0",
+    "playwright-core": "^1.55.0",
+    "pngjs": "^7.0.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=24.24.0"
+  },
+  "name": "pix-exposto-vivo",
+  "private": true,
+  "scripts": {
+    "axe-check": "node scripts/axe-check.mjs",
+    "console-check": "node scripts/console-check.mjs",
+    "export-data": "node scripts/export-data.mjs",
+    "ingest": "node scripts/ingest.mjs",
+    "perf-budget": "node scripts/perf-budget.mjs",
+    "serve": "node scripts/serve.mjs 4173",
+    "test": "node --test tests/*.test.js",
+    "test:coverage": "node --experimental-test-coverage --test-coverage-include='src/analytics.mjs' --test-coverage-include='src/pipeline.mjs' --test-coverage-include='src/data.mjs' --test-coverage-include='src/estados.mjs' --test-coverage-lines=100 --test-coverage-branches=98 --test-coverage-functions=100 --test tests/*.test.js",
+    "test:mutation": "stryker run",
+    "visual-check": "node scripts/visual-check.mjs",
+    "lint": "node scripts/lint-real.mjs",
+    "design-lint": "node scripts/design-lint.mjs",
+    "typecheck": "tsc --noEmit",
+    "teclado-check": "node scripts/teclado-check.mjs",
+    "format-check": "node scripts/format-check.mjs",
+    "knip": "knip",
+    "links": "node scripts/verificar-links.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "overrides": {
+    "minimatch": "^11.0.13",
+    "qs": "^6.17.2"
+  }
+}

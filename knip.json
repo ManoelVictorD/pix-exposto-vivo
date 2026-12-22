@@ -1,0 +1,19 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "observabilidade-ui.js",
+    "frame-buster.js",
+    "sw.js",
+    "sw-register.js",
+    "scripts/*.mjs",
+    "tests/**/*.js"
+  ],
+  "project": [
+    "src/**/*.mjs",
+    "scripts/**/*.mjs"
+  ],
+  "ignoreDependencies": [
+    "axe-core",
+    "k6"
+  ]
+}

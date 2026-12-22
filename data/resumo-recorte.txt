@@ -1,0 +1,21 @@
+PIX EXPOSTO VIVO: incidentes com dados ligados a chaves Pix (chaves pix expostas)
+Registros no recorte: 16 (11 em chaves, 3 em pessoas, 2 em cadastros). Nunca some as grandezas.
+Registros exibidos: 16 de 16.
+TESOURO Secretaria do Tesouro Nacional: cerca de 30 mil cadastros, acesso identificado em 04/11/2026, inicio não publicado; aviso 12/11/2026, nota publicada em 13/11/2026; campos: nome, CPF, e-mail cadastrado
+MP-PR Ministério Público do Paraná: cerca de 12 mil cadastros, acesso 03 a 28/08/2026; aviso público 110 dias após o fim do acesso (16/12/2026); campos: identificadores consultados (CPF, CNPJ e chaves Pix), retorno integral em 748 consultas
+CNJ Conselho Nacional de Justiça: 46,9 milhões chaves, acesso 20 e 21/07/2025; aviso público 2 dias após o fim do acesso (23/07/2025); campos: nome, CPF, chave Pix, instituição financeira, agência, número e tipo da conta, datas de criação da chave
+BANESE Banco do Estado de Sergipe (Banese): cerca de 414 mil chaves, acesso 2021, período exato não publicado no recorte; aviso avisó não datado no recorte; campos: não publicados no recorte
+ACESSO Acessó Soluções de Pagamento: cerca de 160 mil chaves, acesso 2021, período exato não publicado no recorte; aviso avisó não datado no recorte; campos: não publicados no recorte
+ABASTECE Abastece Ai Clube Automobilista Payment: cerca de 137 mil chaves, acesso 2022, período exato não publicado no recorte; aviso avisó não datado no recorte; campos: não publicados no recorte
+99PAY 99Pay Instituição de Pagamento: cerca de 39 mil chaves, acesso 2024, período exato não publicado no recorte; aviso avisó não datado no recorte; campos: não publicados no recorte
+PEFISA Pefisa (financeira da Pernambucanas): 28,2 mil chaves, acesso 30/08/2025 a 27/02/2026; aviso público 21 dias após o fim do acesso (20/03/2026); campos: nome, CPF, instituição de relacionamento, agência, número e tipo da conta, data de abertura da conta, data de criacao e de posse da chave Pix
+AGIBANK Banco Agibank: 5,3 mil chaves, acesso 26/12/2025 a 30/01/2026; aviso fevereiro de 2026, dia não publicado no recorte; campos: nome, CPF parcialmente mascarado, instituição de relacionamento, agência, número e tipo da conta
+TESOURO Secretaria do Tesouro Nacional: cerca de 4 mil chaves, acesso identificado em 04/11/2026, inicio não publicado; aviso 12/11/2026, nota publicada em 13/11/2026; campos: chave Pix do destinatário, dados de pagamentos do Governo Federal
+BANPARA Banco do Estado do Pará (Banpará): 3 mil chaves, acesso 20/03 a 13/04/2024; aviso avisó não datado no recorte; campos: não publicados no recorte
+PC-MA Polícia Civil do Maranhão: 828 chaves, acesso 23 a 30/04/2026; aviso avisó não datado no recorte; campos: não publicados no recorte
+MP-GO Ministério Público de Goiás: 93 chaves, acesso 01/03/2026; aviso público 16 dias após o fim do acesso (17/03/2026); campos: nome, CPF parcialmente oculto, nome da conta, número da conta
+CNJ Conselho Nacional de Justiça: 11 milhões pessoas, acesso 20 e 21/07/2025; aviso público 2 dias após o fim do acesso (23/07/2025); campos: nome, chave Pix, nome do banco, agência, número da conta
+MP-PR Ministério Público do Paraná: 530 pessoas, acesso 03 a 28/08/2026; aviso público 110 dias após o fim do acesso (16/12/2026); campos: nome, CPF ou CNPJ, chave Pix (telefone ou e-mail) com tipo, situação e histórico, instituição financeira, agência, número e tipo da conta, data de abertura da conta
+MP-GO Ministério Público de Goiás: 51 pessoas, acesso 01/03/2026; aviso público 16 dias após o fim do acesso (17/03/2026); campos: nome, CPF parcialmente oculto, nome da conta, número da conta
+Resumo gerado em 2026-12-22.
+Recorte declarado de 22/12/2026: 16 registros de 12 incidentes com número publicado, não a lista completa do registro do Banco Central. Chaves, pessoas e cadastros sao grandezas diferentes e este painel nunca soma as três. Valor marcado como não publicado no recorte não foi divulgado na fonte consultada, e aqui ele nunca vira zero. Dado cadastral exposto não movimenta dinheiro nem abre a conta, mas monta o roteiro do golpe convincente: desconfie de contato que já sabe seu nome, CPF e chave. Consulta de exposição só no canal oficial do órgão atingido; Banco Central e bancos não ligam, não mandam SMS, e-mail nem mensagem aos afetados.

@@ -1,0 +1,40 @@
+{
+  "nome": "pix-exposto-vivo",
+  "tipo_interface": "dashboard",
+  "secoes": [
+    "margem-registro",
+    "capa-processo",
+    "ficha-caso-carimbo",
+    "indice-dossie",
+    "etiquetas-prova",
+    "autos-tempo",
+    "tabela-autos",
+    "grafico-natureza",
+    "consulta-local",
+    "conferencia-protecao"
+  ],
+  "header_nav": "margem-vertical-indice-colado",
+  "cards": {
+    "geometria": "ficha-prova-retangular",
+    "raio": "2px",
+    "sombra": "nenhuma",
+    "colunas": 5
+  },
+  "tipografia": {
+    "display": "Georgia",
+    "corpo": "Segoe UI",
+    "escala": "1.25"
+  },
+  "espacamento": {
+    "ritmo": "16px",
+    "container": "72rem"
+  },
+  "grafico": "canvas-natureza-com-lista",
+  "rolagem": "nativa",
+  "cores": [
+    "#f6f1e7",
+    "#201a17",
+    "#9b2226",
+    "#1d4e89"
+  ]
+}

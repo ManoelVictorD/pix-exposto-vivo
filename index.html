@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pix Exposto Vivo: incidentes com chaves Pix por órgão, período, campos e dias até o aviso</title>
+<meta name="description" content="Painel comparável dos incidentes com dados ligados a chaves Pix: órgão, período de acesso, campos expostos, pessoas atingidas e dias até o aviso público, com fonte e data em cada número. Não publicado nunca vira zero.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f6f1e7'/%3E%3Crect x='4' y='4' width='24' height='24' fill='none' stroke='%239b2226' stroke-width='2.5'/%3E%3Cpath d='M16 8l5 8-5 8-5-8z' fill='%231d4e89'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="elevacao-a11y.css">
+<meta property="og:title" content="Pix Exposto Vivo">
+<meta property="og:description" content="Cerca de 47,9 milhões de chaves Pix expostas desde 2020, 97,9% num único sistema do Estado. Painel por órgão, período, campos, pessoas e dias até o aviso, sem somar grandezas incompatíveis.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f6f1e7">
+<link rel="manifest" href="manifest.webmanifest">
+<script src="frame-buster.js"></script>
+<script src="observabilidade-ui.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pix Exposto Vivo", "url": "https://manoelvictord.github.io/pix-exposto-vivo/", "description": "Painel dos incidentes com dados ligados a chaves Pix por órgão, período, campos expostos, pessoas atingidas e dias até o aviso público.", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<a class="pular" href="#explorar">Pular para explorar os incidentes</a>
+
+<div class="margem" aria-hidden="true"><span>REGISTRO</span><span>16</span><span>2026</span></div>
+
+<header class="capa">
+  <p class="capa-selo">Dossiê aberto · recorte de 22/12/2026 · fonte e data em cada número</p>
+  <h1>Pix <span class="tinta-vermelha">Exposto</span> Vivo</h1>
+  <p class="capa-sub">Cada vazamento de chave Pix vira nota isolada. Juntos, eles contam outra história:
+  <strong>cerca de 47,9 milhões de chaves expostas desde 2020</strong> e <strong>97,9% saíram de um único
+  sistema do Estado</strong>, o Sisbajud do CNJ. No caso mais recente, o MP do Paraná, o acesso durou
+  25 dias com credencial legítima e o aviso público levou <strong>110 dias</strong> após o corte.
+  Este painel compara órgão, período, campos, pessoas e tempo até o aviso, sem somar grandezas incompatíveis.</p>
+  <p class="frescor" id="frescor-aviso" role="status">Recorte coletado em 22/12/2026, revisar até 21/01/2027.</p>
+  <p class="capa-fonte" id="hero-fonte">Fonte principal: Banco Central do Brasil, comunicados de ocorrência com dados ligados a chaves Pix, cruzada com os comunicados de cada órgão atingido.</p>
+  <div class="ficha" role="img" aria-label="Ficha do caso mais recente: MP do Paraná, 530 pessoas, acesso de 3 a 28 de agosto de 2026, aviso público em 16 de dezembro de 2026, 110 dias após o corte">
+    <div class="ficha-topo" aria-hidden="true"><span>CASO 2026/06</span><span>MP-PR</span></div>
+    <div class="ficha-linhas" aria-hidden="true">
+      <span><b>530</b><i>pessoas com nome, CPF ou CNPJ, chave e conta acessados</i></span>
+      <span><b>25 dias</b><i>de acesso com credencial legítima, volume anormal</i></span>
+      <span><b>110 dias</b><i>do corte do acesso ao aviso público</i></span>
+      <span><b>12 mil</b><i>identificadores consultados no mínimo, 748 retornos integrais</i></span>
+    </div>
+    <div class="carimbo" aria-hidden="true">AVISO<br>16/12/2026</div>
+  </div>
+</header>
+
+<nav class="indice" aria-label="Índice do dossiê">
+  <a href="#titulo-marcos">Linha do tempo</a>
+  <a href="#explorar">Incidentes</a>
+  <a href="#titulo-contagens">Por natureza</a>
+  <a href="#titulo-lista">Sua consulta</a>
+  <a href="#titulo-checklist">Se proteger</a>
+</nav>
+
+<main id="conteudo">
+  <section class="secao" aria-label="Números do recorte">
+    <div id="kpis" class="kpis">
+<article class="kpi"><div class="kpi-valor">cerca de 47,9 milhões</div><div class="kpi-rotulo">Chaves expostas desde 2020</div><p class="kpi-detalhe">Soma de casos do registro do Banco Central até março de 2026.</p><p class="kpi-fonte">Fonte: Banco Central, março de 2026</p></article>
+<article class="kpi"><div class="kpi-valor">97,9%</div><div class="kpi-rotulo">Parte do total num único sistema do Estado</div><p class="kpi-detalhe">46.893.242 chaves saíram do Sisbajud, do CNJ, em julho de 2025.</p><p class="kpi-fonte">Fonte: CNJ, 23/07/2025</p></article>
+<article class="kpi"><div class="kpi-valor">530 pessoas</div><div class="kpi-rotulo">Pessoas no caso mais recente do recorte</div><p class="kpi-detalhe">MP do Paraná, acesso de 03 a 28/08/2026, aviso em 16/12/2026.</p><p class="kpi-fonte">Fonte: Banco Central e MPPR, 16/12/2026</p></article>
+</div>
+  </section>
+
+  <section class="secao" aria-labelledby="titulo-marcos">
+    <h2 id="titulo-marcos">Linha do tempo do registro</h2>
+    <p class="secao-intro">Oito marcos, dos primeiros casos de 2021 ao aviso do caso MPPR.
+    Toque num marco para filtrar a métrica correspondente e ver os registros.</p>
+    <div id="marcos" class="marcos"></div>
+    <p class="mapa-nota" id="ultimo-marco">Último marco calculado ao abrir a página.</p>
+  </section>
+
+  <section class="secao" id="explorar" aria-labelledby="titulo-explorar">
+    <h2 id="titulo-explorar">Explorar os 16 registros por métrica</h2>
+    <p class="secao-intro">Chaves, pessoas e cadastros são grandezas diferentes: o mesmo incidente
+    pode aparecer em mais de uma, e nenhuma soma mistura as três. Onde a fonte não publica período,
+    campos ou data do aviso, o painel escreve <strong>não publicado no recorte</strong>:
+    não publicado nunca vira zero. A barra usa escala logarítmica, para 93 chaves continuarem
+    visíveis ao lado de 46,9 milhões, e o número exato está escrito ao lado.</p>
+    <div id="form-filtros">
+      <div class="campos">
+        <label>Métrica
+          <select id="filtro-tipo" name="metrica">
+            <option value="todos">Chaves, pessoas e cadastros (sem somar)</option>
+            <option value="chaves">Só chaves Pix expostas</option>
+            <option value="pessoas">Só pessoas atingidas</option>
+            <option value="cadastros">Só cadastros e identificadores</option>
+          </select>
+        </label>
+        <label>Natureza do órgão
+          <select id="filtro-nivel" name="natureza">
+            <option value="todos">Todas as naturezas</option>
+          </select>
+        </label>
+        <label>Situação do aviso
+          <select id="filtro-uf" name="situacao">
+            <option value="todos">Com e sem aviso datado</option>
+            <option value="com-aviso">Só com aviso datado</option>
+            <option value="sem-aviso">Só aviso não datado no recorte</option>
+          </select>
+        </label>
+        <label>Buscar órgão
+          <input id="busca" name="busca" type="search" autocomplete="off"
+            placeholder="Ex.: Paraná, CNJ, Tesouro">
+        </label>
+      </div>
+      <p id="filtro-erro" class="erro" role="alert" hidden></p>
+    </div>
+    <div id="resultado" aria-live="polite" aria-busy="true">
+      <div class="estado-carregando" data-estado="carregando" role="status">
+        <div class="skeleton skeleton-linha" aria-hidden="true"></div>
+        <p>Carregando os registros do recorte…</p>
+      </div>
+    </div>
+    <div class="tabela-rolavel" tabindex="0" role="region" aria-label="Tabela rolável: incidentes por órgão, métrica, período e aviso">
+      <table id="tabela-incidentes">
+        <thead><tr>
+          <th scope="col">Órgão</th><th scope="col">Métrica e natureza</th><th scope="col">Valor e período de acesso</th>
+          <th scope="col">Aviso público</th><th scope="col">Detalhe</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="acoes">
+      <button type="button" id="btn-copiar">Copiar resumo do filtro</button>
+      <button type="button" id="btn-csv">Baixar CSV do filtro</button>
+      <span id="acao-status" class="acao-status" aria-live="polite"></span>
+    </div>
+    <article id="detalhe" class="detalhe" aria-live="polite"></article>
+    <p class="aviso" id="aviso"></p>
+  </section>
+
+  <section class="secao" aria-labelledby="titulo-contagens">
+    <h2 id="titulo-contagens">Registros por natureza do órgão</h2>
+    <p class="secao-intro">Os 16 registros em seis naturezas. Órgão público consultando dado de chave
+    aparece em quatro delas: Judiciário, Ministério Público, Executivo e segurança pública.
+    É padrão de controle de consulta, não azar de um órgão só.</p>
+    <canvas id="grafico-naturezas" class="grafico-naturezas" width="900" height="300" role="img" aria-label="Gráfico de barras: registros por natureza do órgão, instituição de pagamento e financeira com 4, Ministério Público com 4, banco com 3, Judiciário com 2, Executivo federal com 2 e segurança pública com 1"></canvas>
+    <div id="contagens" class="contagens"></div>
+  </section>
+
+  <section class="secao" aria-labelledby="titulo-lista">
+    <h2 id="titulo-lista">Sua consulta (CSV local)</h2>
+    <p class="secao-intro">Cole ou importe um CSV <code>orgao;data</code> com o código do órgão e uma
+    data e receba a leitura de cada linha: dentro do período de acesso, dia do aviso público ou fora
+    dos períodos publicados. O arquivo é lido só no seu navegador, nada é enviado. Estar na janela
+    não prova exposição: só o canal oficial do órgão confirma.</p>
+    <label class="rotulo-bloco" for="csv-texto">Consultas em CSV</label>
+    <textarea id="csv-texto" rows="5" spellcheck="false" placeholder="orgao;data&#10;MP-PR;2026-08-10&#10;CNJ;21/07/2025&#10;TESOURO;2026-11-12"></textarea>
+    <div class="acoes">
+      <button type="button" id="btn-importar">Cruzar com o recorte</button>
+      <label class="botao-arquivo">Importar arquivo CSV
+        <input id="csv-arquivo" type="file" accept=".csv,text/csv" hidden>
+      </label>
+      <span id="csv-status" class="acao-status" aria-live="polite"></span>
+    </div>
+    <div class="tabela-rolavel" tabindex="0" role="region" aria-label="Tabela rolável: suas consultas cruzadas com o recorte">
+      <table id="tabela-importados">
+        <thead><tr>
+          <th scope="col">Órgão</th><th scope="col">Data</th><th scope="col">Leitura no recorte</th>
+        </tr></thead>
+        <tbody><tr><td colspan="3" class="vazio" data-estado="vazio">Nenhuma consulta cruzada ainda. Cole um CSV ou importe o arquivo para ver a leitura das suas datas.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="titulo-checklist">
+    <h2 id="titulo-checklist">Dado cadastral vazou: confira</h2>
+    <ul id="checklist" class="checklist"></ul>
+  </section>
+</main>
+
+<footer>
+  <p id="fontes"></p>
+  <p>Pix Exposto Vivo: painel aberto e gratuito. Código e dados em
+  <a href="https://github.com/ManoelVictorD/pix-exposto-vivo">github.com/ManoelVictorD/pix-exposto-vivo</a>.</p>
+</footer>
+
+<script type="module" src="src/app.mjs"></script>
+<script src="sw-register.js" defer></script>
+</body>
+</html>
