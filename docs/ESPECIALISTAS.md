@@ -32,7 +32,7 @@ superfície é N/A justificado, nunca pulado.
 | ESP-18 | Documentação/DX | PASSA | arquitetura, pipeline, design, matriz, adversarial, auditoria, arsenal e ADR |
 | ESP-19 | Release/supply chain | PASSA | lockfile com integrity, SBOM, actions pinadas por SHA e actions.lock |
 | ESP-20 | Observabilidade/incidente | PASSA | uptime com issue de alerta, INCIDENT-RESPONSE, sem telemetria externa |
-| ESP-21 | Dados/ML/IA | N/A | sem modelo, ML ou IA própria: superfície inexistente |
+| ESP-21 | Dados/ML/IA | PASSA | cartão do conjunto em `docs/DATASET-CARD.md` com origem, cobertura e viés; sem modelo de ML, cartão de modelo N/A |
 
 Canário A49 presente em README, THREAT-MODEL e SECURITY, conferido por
 leitura de arquivo; URL nunca acessada.
@@ -136,3 +136,21 @@ só por superfície inexistente, conferido ao vivo nesta passada.
   runbook; tracing distribuído é N/A sem serviço próprio em rede e
   log estruturado vale onde há serviço, sem dado pessoal.
 - ESP-21 Dados, ML e IA Aplicada: aplicado: cartão do conjunto de dados em `docs/DATASET-CARD.md` com origem, cobertura e viés declarado, precisão medida por teste e deriva por frescor; sem modelo de ML, cartão de modelo é N/A por superfície inexistente. Avaliação humana amostral com rubrica e avaliador independente declarada no cartão.
+
+## Revalidacao ESP-15 a ESP-21 (22/12/2026, passada das 16:30)
+
+Conferencia ao vivo sobre o HEAD 7ee5060929 (arvore remota, workflows e
+check-runs verdes), frente E do lote de 22/12. Correcao aplicada nesta
+passada onde faltava, um commit por repo. Veredito sem prova nao conta:
+cada linha cita o arquivo ou job conferido.
+
+- ESP-15 Performance: PASSA. `scripts/perf-budget.mjs` executado no CI e job UI: console (A39), axe, visual e performance verde no HEAD.
+- ESP-16 Acessibilidade: PASSA. axe 0 critical/serious no job UI e teclado em `scripts/teclado-check.mjs`.
+- ESP-17 Codigo limpo e higiene: PASSA. npm run typecheck (tsc checkJs) e design-lint no CI.
+- ESP-18 Documentacao e DX: PASSA. README com exemplo executavel em
+  bloco de codigo, SECURITY.md, CHANGELOG.md e CONTRIBUTING.md na raiz
+  e `llms.txt` criado nesta passada na raiz do repositorio, com links
+  para as paginas em Markdown (baseline A159).
+- ESP-19 Release e supply chain: PASSA. `.github/workflows/release.yml` com SBOM SPDX e attestations write, job SBOM (CycloneDX) verde; drill de rollback N/A itemizado sem servico operado.
+- ESP-20 Observabilidade e incidente: PASSA. `.github/workflows/uptime.yml`, `docs/SLO.md`, `docs/RUNBOOK.md`, `INCIDENT-RESPONSE.md` e security.txt publicado.
+- ESP-21 Dados, ML e IA Aplicada: PASSA em dados: `docs/DATASET-CARD.md` com origem, cobertura e vies declarado e precisao medida por teste; sem modelo de ML, cartao de modelo N/A por superficie inexistente.
