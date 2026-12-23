@@ -166,3 +166,21 @@ Conferência sobre o HEAD remoto 1678d9759c e correções aplicadas nesta passad
 - ESP-05 Back-end/API: N/A justificado. Sem servidor, API ou banco, painel estático.
 - ESP-06 Dados/BI: PASSA. `docs/DICIONARIO-DE-DADOS.md`, fonte e data em cada número e não publicado nunca como zero conferidos.
 - ESP-07 Mobile/PWA: PASSA. Manifest com maskable distinto, shortcuts, capturas wide e narrow e share_target N/A justificado já existiam; id e descrição do manifest aplicados nesta passada.
+
+## Passada ESP-08 a ESP-14 de 2026-12-23 (13:30, frente lote)
+
+Conferencia sobre o HEAD remoto `3501e8f1357ddd88cc53bf0dfebcb1c4e42da4b1` lido ao vivo antes de
+editar, com snapshot local identico e diff vazio. Catalogo de boas
+praticas, secoes ESP-08 a ESP-14, cruzado pratica a pratica contra a
+superficie real: painel estatico de incidentes publicos do Pix, sem servidor. Veredito sem prova nao conta; N/A so
+por superficie inexistente, com o motivo na linha.
+
+| Codigo | Catalogo para decisao | Veredito e evidencia |
+|---|---|---|
+| ESP-08 Desktop | Electron endurecido e particao de sessao por contexto (inserido em 2026-12-22, documentacao do Electron, session e clearStorageData) | N/A justificado: sem aplicativo desktop empacotado, superficie inexistente |
+| ESP-09 IoT/embarcados | Validacao de todo dado de entrada do dispositivo por tamanho, estrutura e conteudo (inserido em 2026-12-22, ETSI EN 303 645, provisao 5.13) | N/A justificado: sem firmware, sensor ou hardware proprio, superficie inexistente |
+| ESP-10 Cloud/DevOps/SRE | SLO com orcamento de erro, rollback exercitado e postmortem sem culpa (inserido em 2026-12-22, Google SRE Book, capitulo 15) | PASSA: `docs/SLO.md`, `docs/ROLLBACK.md` e `docs/RUNBOOK.md` conferidos, com postmortem sem culpa registrado onde faltava nesta passada |
+| ESP-11 Seguranca ofensiva | Engano de cache web e confusao de caminho pelo caminho real (inserido em 2026-12-22, OWASP Cheat Sheet Series, Web Cache Security) | N/A justificado para engano de cache: sem rota autenticada, sem sessao e sem resposta privada; painel estatico publico |
+| ESP-12 Seguranca defensiva/AppSec | DAST ZAP com fail_action e instalacao Python com verificacao de hash onde houver requirements (inserido em 2026-12-22, documentacao oficial do pip, Secure installs) | PASSA: ZAP com fail_action true conferido em `.github/workflows/zap.yml`; sem requirements Python, hash de pip e N/A por superficie inexistente |
+| ESP-13 Privacidade/LGPD/governanca de IA Aplicada | Plano de comunicacao de incidente com dado pessoal (inserido em 2026-12-22, LGPD artigo 48 e Resolucao CD/ANPD 15/2024) | PASSA aplicado nesta passada em `INCIDENT-RESPONSE.md`: avaliacao de risco, comunicacao em ate tres dias uteis quando o criterio legal se aplicar e registro de todo incidente por no minimo cinco anos; `PRIVACY.md` conferido |
+| ESP-14 QA todas as camadas | Teste de confirmacao e de regressao apos correcao de defeito (inserido em 2026-12-22, ISTQB CTFL v4.0, secao 2.2.3) | PASSA aplicado nesta passada em `docs/MATRIZ-TESTES.md`, com conferencia de zero GAP aberto real na matriz |
