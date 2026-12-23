@@ -1,6 +1,7 @@
 # Changelog
 
 ## 1.0.0 (2026-12-22)
+- passada ESP-15 a ESP-21 de 2026-12-23 (16:30, frente lote): matriz re-verificada em docs/ESPECIALISTAS.md, sugestão de correção WCAG 3.3.3 aplicada onde havia formulário real.
 - passada ESP-08 a ESP-14 de 2026-12-23: matriz zerada em docs/ESPECIALISTAS.md, postmortem sem culpa, plano de comunicacao de incidente com dado pessoal e confirmacao com regressao apos correcao registrados, com correcao executavel onde a superficie existe.
 
 - Nascimento do Pix Exposto Vivo no lote GitHub de 22/12/2026

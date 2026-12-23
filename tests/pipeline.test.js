@@ -55,9 +55,9 @@ test("tetos duros: bytes, linhas e conteúdo inválido", () => {
   const muitas = Array.from({ length: 2001 }, (_, i) =>
     `CNJ;2025-07-${String((i % 28) + 1).padStart(2, "0")}`).join("\n");
   assert.match(parseCsvConsultas(muitas).erro, /2000 linhas/);
-  assert.equal(parseCsvConsultas(42).erro, "conteúdo inválido");
+  assert.equal(parseCsvConsultas(42).erro, "conteúdo inválido: envie um arquivo CSV em texto, com uma consulta por linha");
   const analise = analisarCsvConsultas(42);
-  assert.equal(analise.erro, "conteúdo inválido");
+  assert.equal(analise.erro, "conteúdo inválido: envie um arquivo CSV em texto, com uma consulta por linha");
   assert.equal(analise.comPeriodo, 0);
 });
 

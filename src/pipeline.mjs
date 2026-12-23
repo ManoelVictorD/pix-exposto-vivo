@@ -34,14 +34,14 @@ export function parseData(texto) {
 
 export function parseCsvConsultas(conteudo) {
   if (typeof conteudo !== "string") {
-    return { itens: [], rejeitadas: [], erro: "conteúdo inválido" };
+    return { itens: [], rejeitadas: [], erro: "conteúdo inválido: envie um arquivo CSV em texto, com uma consulta por linha" };
   }
   if (new TextEncoder().encode(conteudo).length > MAX_BYTES_CSV) {
-    return { itens: [], rejeitadas: [], erro: "arquivo acima do teto de 1 MB" };
+    return { itens: [], rejeitadas: [], erro: "arquivo acima do teto de 1 MB: divida o CSV em partes menores que 1 MB e importe uma de cada vez" };
   }
   const linhas = conteudo.split(/\r?\n/).filter((l) => l.trim() !== "");
   if (linhas.length > MAX_LINHAS_CSV) {
-    return { itens: [], rejeitadas: [], erro: `acima do teto de ${MAX_LINHAS_CSV} linhas` };
+    return { itens: [], rejeitadas: [], erro: `acima do teto de ${MAX_LINHAS_CSV} linhas: divida o CSV em partes com no máximo ${MAX_LINHAS_CSV} linhas e importe uma de cada vez` };
   }
   const itens = [];
   const rejeitadas = [];
