@@ -1,4 +1,6 @@
 {
+  "id": "./",
+  "description": "Painel comparável dos incidentes com dados ligados a chaves Pix, por órgão, período, campos expostos e dias até o aviso, com fonte e data em cada número.",
   "name": "Pix Exposto Vivo",
   "short_name": "PixExpostoVivo",
   "lang": "pt-BR",

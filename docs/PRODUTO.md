@@ -48,3 +48,15 @@ Valores com "cerca de" na fonte entram marcados como aproximados.
 Dado cadastral exposto não movimenta dinheiro nem abre a conta,
 segundo o Banco Central; o risco é o golpe convincente. Consulta de
 exposição só pelo canal oficial do órgão atingido.
+
+## Jobs, métricas, árvore e Kano
+
+Jobs-to-be-done (JTBD): quando sai a manchete de mais um vazamento ligado a chave Pix, quero comparar órgão, sistema, campo exposto e dias até o aviso com fonte e data, para decidir se é exceção ou padrão e onde apertar o controle.
+
+Métrica North Star: consultas em que a pessoa compara incidentes na mesma grandeza e sai com a repetição por órgão e o tempo até o aviso conferidos na fonte.
+
+Métrica de guarda: nenhum número sem fonte e data, grandezas diferentes nunca somadas e não publicado nunca vira zero.
+
+Árvore de oportunidade e solução (OST): resultado desejado é decidir com número conferível onde o controle de consulta falha de forma repetida. Oportunidades: casos isolados sem comparação, grandezas misturadas na manchete e aviso público tardio sem medida. Soluções entregues: 16 registros comparáveis por órgão e natureza, soma só na mesma métrica exata, linha do tempo e exportação CSV. Experimento de validação: responder com o painel, em minutos, qual órgão se repete e quanto levou para avisar, conferindo cada número na fonte citada.
+
+Classificação de Kano (hipótese, sem amostra): hipótese sem amostra coletada, a validar com quem usa: básico, fonte e data em cada número; desempenho, filtro e soma sem misturar grandezas; encantamento, copiar resumo pronto para a matéria ou o relatório. Nenhuma telemetria é coletada, então a classificação não é medição.
