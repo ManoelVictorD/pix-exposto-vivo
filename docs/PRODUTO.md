@@ -60,3 +60,29 @@ Métrica de guarda: nenhum número sem fonte e data, grandezas diferentes nunca 
 Árvore de oportunidade e solução (OST): resultado desejado é decidir com número conferível onde o controle de consulta falha de forma repetida. Oportunidades: casos isolados sem comparação, grandezas misturadas na manchete e aviso público tardio sem medida. Soluções entregues: 16 registros comparáveis por órgão e natureza, soma só na mesma métrica exata, linha do tempo e exportação CSV. Experimento de validação: responder com o painel, em minutos, qual órgão se repete e quanto levou para avisar, conferindo cada número na fonte citada.
 
 Classificação de Kano (hipótese, sem amostra): hipótese sem amostra coletada, a validar com quem usa: básico, fonte e data em cada número; desempenho, filtro e soma sem misturar grandezas; encantamento, copiar resumo pronto para a matéria ou o relatório. Nenhuma telemetria é coletada, então a classificação não é medição.
+
+### Tabela de Kano nas cinco classes
+
+O parágrafo acima resume três itens; a tabela abaixo completa a
+classificação nas cinco classes da baseline A158. A segunda classe
+é chamada aqui de Unidimensional, sinônimo de Desempenho, nome usado
+na A158 e no grupo A desta passada. Origem declarada: hipótese a
+partir das funcionalidades reais documentadas no README e neste
+arquivo, sem amostra de leitores, sem telemetria e sem nenhum
+coeficiente de satisfação ou de insatisfação inventado. Regra de
+lançamento: funcionalidade Obrigatória incompleta reprova o
+lançamento. Item Indiferente ou Reversa não entra no produto sem
+justificativa registrada.
+
+| Funcionalidade | Classe | Justificativa |
+|---|---|---|
+| Fonte e data em cada número, com recorte declarado e valor aproximado marcado como aproximado | Obrigatória | Sem procedência por número, o painel vira outra manchete sem conferência, justamente a dor que ele existe para resolver. |
+| Soma do filtro só na mesma métrica e com valor exato, com recusa testada de mistura de grandezas | Obrigatória | Somar chaves com pessoas ou cadastro com identificador produziria o total enganoso que a métrica de guarda proíbe. |
+| Não publicado nunca vira zero em período, campos expostos ou data de aviso | Obrigatória | Transformar silêncio da fonte em zero esconderia lacuna de divulgação e falsearia a comparação entre órgãos. |
+| Filtros por métrica, natureza e situação do aviso, com busca tolerante a acento | Unidimensional | Quanto mais preciso o recorte, mais direta a resposta sobre onde o caso se repete; filtro fraco devolve a lista inteira para garimpar. |
+| Dias até o aviso público calculados por código quando as duas datas foram publicadas | Unidimensional | O valor cresce com a cobertura de datas publicadas; sem as duas datas, o painel não calcula prazo em vez de estimar. |
+| Copiar resumo pronto para a matéria ou para o relatório | Atrativa | Quem compara espera ler a tela; sair com texto conferível colável economiza a transcrição manual dos números. |
+| CSV local no formato orgao;data lido só no navegador, com tetos defensivos de tamanho e de linhas | Atrativa | Permite cruzar a própria lista de datas com os períodos publicados sem enviar arquivo a servidor nenhum. |
+| Gráfico de registros por natureza ao lado da lista acessível com os mesmos registros | Indiferente | Quem lê a lista acessível já tem o dado completo; o gráfico é outra leitura do mesmo conjunto, não informação nova. |
+| Checklist de proteção contra golpe com dado cadastral vazado | Indiferente | É orientação adjacente útil, mas não muda a comparação de incidentes, que é o trabalho central do painel. |
+| Consulta individual por chave Pix ou CPF para saber se a pessoa foi atingida | Reversa | Coletaria justamente o dado sensível que vazou e usurparia o canal oficial do órgão atingido; a consulta de exposição é só pelo canal oficial. |
