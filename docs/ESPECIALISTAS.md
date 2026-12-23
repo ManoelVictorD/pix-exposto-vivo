@@ -216,3 +216,5 @@ no goal do programa.
   prova; a proveniência existente é a atestação do GitHub.
 - ESP-20 Observabilidade e incidente: PASSA: `docs/RUNBOOK.md` específico, `docs/SLO.md`, workflow de uptime e plano de incidente conferidos. Profiling contínuo da fila A167 é N/A por superfície inexistente: sem serviço de longa duração operado continuamente.
 - ESP-21 Dados, ML e IA Aplicada: PASSA em dados: `docs/DATASET-CARD.md` conferido; sem modelo treinado. Divisão treino e teste da fila A167 é N/A por superfície inexistente.
+
+- ESP-20 Observabilidade e incidente, 2026-12-23: PASSA, runbook refeito com a regra de contenção de dado pessoal e a proibição de transformar não publicado em zero; o anterior caiu na re-auditoria por parecer molde trocando o nome.
