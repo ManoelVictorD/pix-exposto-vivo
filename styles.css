@@ -70,10 +70,12 @@ body {
   font-size: 0.72rem;
   letter-spacing: 0.2em;
   color: var(--tinta-suave);
-  writing-mode: vertical-rl;
   background: var(--papel);
   z-index: 5;
 }
+/* writing-mode no span, nao no conteiner: no conteiner o eixo
+   do flex gira e os spans seguintes saem pela esquerda. */
+.margem span { writing-mode: vertical-rl; }
 .capa, .indice, main, footer {
   max-width: var(--container);
   margin: 0 auto;
