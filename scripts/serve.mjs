@@ -78,6 +78,12 @@ export function caminhoRealConfinado(raiz, pathname) {
 
 export function criarServidor(raiz = root, portaServidor = port) {
   return createServer((req, res) => {
+    // ESP-11 (WSTG-CONF-06): servidor de leitura só aceita GET e HEAD.
+    if (req.method !== "GET" && req.method !== "HEAD") {
+      res.writeHead(405, { "Content-Type": "text/plain; charset=utf-8", Allow: "GET, HEAD" });
+      res.end("method not allowed");
+      return;
+    }
     try {
       if (!hostPermitido(req.headers.host, portaServidor) ||
           !originPermitida(req.headers.origin, portaServidor)) {
@@ -105,6 +111,7 @@ export function criarServidor(raiz = root, portaServidor = port) {
         return;
       }
       res.writeHead(200, { "Content-Type": TYPES[extname(path)] ?? "application/octet-stream" });
+      if (req.method === "HEAD") { res.end(); return; }
       createReadStream(path).pipe(res);
     } catch {
       res.writeHead(500);

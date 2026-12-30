@@ -222,3 +222,29 @@ no goal do programa.
 ## ESP-01 Produto: passada de 27/12/2026
 
 Veredito ESP-01: PASSA nesta passada, amarrado ao HEAD base `5be8e438eca9` (`5be8e438eca933e768237122aac1131ec474855d`) e ao commit filho direto desta passada, que contém este registro; o HEAD final publicado e o CI são conferidos no relatório do grupo G da passada de 27/12/2026 às 06:15. Aplicado em `docs/PRODUTO.md`, preservando tudo o que existia: feature toggles com ciclo de vida ou N/A nomeado justificado por superfície, árvore de oportunidade e solução com North Star sem telemetria afirmada, Kano com 10 itens, 2 em cada classe obrigatória, desempenho, atrativa, indiferente e reversa, CD3 com 5 candidatos ordenados com valores estimados próprios deste repo, pré-mortem com 5 causas com mitigação, sinal ou decisão e dono, mapeamento de suposições em desejabilidade, viabilidade e factibilidade com teste mais barato, mapa de impacto de Gojko Adzic com ator, impacto, entregável e suposição testável e teste de porta falsa com hipótese, limiar definido antes, registro do resultado e retirada do artefato. Nenhum número, usuário, métrica ou amostra inventado; hipótese registrada como hipótese. Vereditos existentes das demais disciplinas preservados sem alteração.
+
+## Passada de 2026-12-30, práticas novas ESP-08 a ESP-14 (A196)
+
+Base relida no remoto antes da edição: `342b3383261b2fbe1ac96fc064458c85e3cc267a`. Produto em questão:
+painel comparável dos incidentes de dados ligados a chaves Pix. Vereditos desta passada, só destas sete práticas:
+
+| Prática | Veredito |
+| --- | --- |
+| ESP-08 | N/A |
+| ESP-09 | N/A |
+| ESP-10 | PASSA |
+| ESP-11 | PASSA |
+| ESP-12 | PASSA |
+| ESP-13 | N/A |
+| ESP-14 | PASSA |
+
+Este painel já tinha orçamento de erro de 1% sobre verificações horárias e alerta por taxa de queima em três pares de janela, 24 h com 1 h, 72 h com 6 h e 30 dias com 72 h, com a janela curta perto de um doze avos da longa nas duas primeiras. A passada transformou essa regra em prova executável: o teste roda scripts/taxa-de-queima.mjs nos limiares 6, 3 e 1 e confere código de saída e valor calculado, e registra precisão, cobertura e rearme no SLO. O servidor estático local, que serve o projeto em loopback para conferência, respondia a POST, PUT e DELETE com o arquivo pedido; a correção recusa método fora de GET e HEAD com 405 e o teste exercita o servidor real em porta efêmera, incluindo método inventado. Os pares cruzam métrica (chaves, pessoas e cadastros), natureza do órgão, situação do aviso e termo de busca sobre o recorte real de incidentes, com o oráculo de que todo item devolvido satisfaz os quatro filtros ao mesmo tempo. Sem aplicativo desktop para macOS e sem dispositivo associado, as duas primeiras práticas são N/A por superfície buscada e não encontrada. O sigilo pós-término também é N/A aqui, e por motivo diferente: o painel não trata dado pessoal individual, só agregado público, então não existe titular, operador ou cópia para recolher.
+
+A análise de causa raiz ficou operacional no SECURITY.md, com registro
+semeado pela correção confirmada de 2026-12-25 e processo de padrão,
+busca de semelhante da mesma classe e atualização do processo. O teste
+novo desta passada roda na suíte do repositório e mede a cobertura de
+pares em vez de apenas afirmar que ela existe. Fonte das práticas:
+baseline A196, com Apple Developer Documentation, NCSC, Google SRE
+Workbook capítulo 5, OWASP WSTG-CONF-06, NIST SP 800-218 prática RV.3,
+LGPD artigo 47 e NIST SP 800-142.
