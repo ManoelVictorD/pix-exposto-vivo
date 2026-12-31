@@ -28,3 +28,15 @@ com 72 h pega queima lenta que as janelas curtas não veem. Detecção: a
 verificação horária limita a detecção do par 24 h com 1 h a cerca de uma
 hora. Rearme: o incidente só fecha com a janela curta abaixo do limiar
 em verificação nova, nunca por ausência de verificação.
+
+## Quando chamar uma pessoa (ESP-20, 2026-12-31)
+
+O dossiê chama uma pessoa quando o dado publicado estiver errado de um
+jeito que induz decisão, por exemplo incidente atribuído ao órgão
+errado ou período trocado, e a correção depender de republicar a base.
+Também chama se a página sair do ar no dia em que um incidente novo
+entrar, porque é quando a consulta dispara. Lentidão passageira,
+contador defasado por horas e link externo quebrado esperam a próxima
+janela de trabalho: nenhum deles muda o que o leitor conclui sobre o
+incidente, e plantão sem ação possível só treina a equipe a ignorar o
+próximo aviso.

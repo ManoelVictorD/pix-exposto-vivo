@@ -248,3 +248,31 @@ pares em vez de apenas afirmar que ela existe. Fonte das práticas:
 baseline A196, com Apple Developer Documentation, NCSC, Google SRE
 Workbook capítulo 5, OWASP WSTG-CONF-06, NIST SP 800-218 prática RV.3,
 LGPD artigo 47 e NIST SP 800-142.
+
+## ESP-15 a ESP-21 (2026-12-31)
+
+Um dossiê de incidentes com chaves Pix vale pela confiança no número e
+na data. Se uma falha de leitura some calada, o leitor conclui que o
+órgão avisou rápido quando ninguém sabe. Foi contra esse estrago que
+as sete práticas foram relidas hoje.
+
+- ESP-15, N/A: a página não exibe fotografia nem ilustração de
+  conteúdo; os PNG do repo são ícones, capturas de vitrine e baselines
+  de teste visual, buscados em `index.html`, `src/`, `icons/` e
+  `screenshots/`.
+- ESP-16, PASSA: página única com título descritivo próprio no
+  `index.html`, nomeando órgão, período, campos e dias até o aviso; o
+  índice interno é âncora da mesma página, não vista separada.
+- ESP-17, PASSA: o registro do service worker em `sw-register.js`
+  ganhou a justificativa no lugar, e o `except` do conferidor de links
+  explica por que o arquivo ilegível fica fora do índice.
+- ESP-18, PASSA: `.env.example` criado com o Chrome do QA e o endereço
+  do teste de carga, sem valor real; `.gitignore` passou a barrar
+  `.env` e variantes mantendo o exemplo.
+- ESP-19, PASSA: dependency review restrito a pull request, action
+  presa por SHA completo e severidade alta reprovando, no `ci.yml`.
+- ESP-20, PASSA: `docs/SLO.md` define quando chamar uma pessoa, dado
+  errado que induz decisão ou página fora do ar no dia do incidente.
+- ESP-21, N/A: nenhum modelo é treinado ou servido; o conjunto é dado
+  versionado de incidentes, conferido em `data/` e `scripts/`, sem
+  inferência em tempo de leitura.

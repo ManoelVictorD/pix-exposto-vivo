@@ -5,3 +5,8 @@ dist/
 *.log
 reports/
 .stryker-tmp/
+
+# Ambiente local nunca entra no repo; so o exemplo sem valor real
+.env
+.env.*
+!.env.example
